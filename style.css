@@ -1,0 +1,1011 @@
+/* Global styles */
+* {
+    margin: 0;
+    padding: 0;
+    scroll-padding-top: 20%;
+}
+
+body {
+    font-family: 'Poppins';
+    line-height: 1;
+    color: white;
+    background-color: #1A1A2E;
+}
+
+
+/* Color palette */
+:root {
+    --primary-color: #003135;
+    --secondary-color: #024950;
+    --accent-color: #0FA4AF;
+    --background-color: #fbfeff;
+    --text-color: black;
+}
+section {
+    
+    padding: 5% 10% 5% 10%;
+    margin: 3% 0;
+    background: white;
+    background-color: white;
+    border-radius: 2%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+    opacity: 0;
+    transform: translateY(10%);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+h2 {
+    font-size: 2rem;
+    margin-bottom: 3%;
+    border-bottom: 2px solid var(--accent-color);
+    display: inline-block;
+    padding-bottom: 1%;
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+section:hover {
+    transform: translateY(-5px);
+}
+p{
+    color: #555;
+    font-size: 1.2rem;
+    text-align: justify;
+    line-height:    1.6;
+}
+ul, li {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #555;
+    text-align: justify;
+}
+ul {
+    list-style-type: disc;
+    margin-left: 20px;
+}
+a {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+a:hover {
+    color: var(--secondary-color);
+}
+.section-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+
+
+/* Header styles */
+header {
+    background: var(--primary-color);
+    color: white;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.322);
+}
+
+
+
+
+/* Navigation styles */
+.news-scroll a{
+    color: rgb(255, 0, 85);
+    padding-bottom: 2%;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+.nav-links li {
+    position: relative; /* Make the parent element relative for absolute positioning of the pseudo-element */
+    margin-left: 5px;
+    transition: transform 0.3s ease; /* Smooth scaling transition for the list items */
+}
+.nav-links li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1.05rem;
+    letter-spacing: 1px;
+    padding: 0.5rem 1rem;
+    display: block; /* Make the entire list item clickable */
+    transition: transform 0.3s ease, color 0.3s ease, text-shadow 0.3s ease; /* Transition for text scaling and color */
+    font-weight: bold;
+
+}
+.nav-links li a::after {
+    content: ''; /* Creates a pseudo-element */
+    display: block;
+    width: 0; /* Start with a width of 0 */
+    height: 2px; /* Height of the underline */
+    background: #49f1fd; /* Color of the underline */
+    transition: width 0.3s ease; /* Smooth transition for the width */
+    position: absolute;
+    bottom: -4px; /* Position the underline below the text */
+    left: 0; /* Align to the left */
+}
+.nav-links li:hover a {
+    color: #49f1fd; /* Change text color on hover */
+    text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.5); /* Add subtle shadow to enhance the pop-out effect */
+    font-weight: bold;
+}
+.nav-links li a:hover::after {
+    width: 100%; /* Expand the underline to full width on hover */
+}
+/* Active state for navbar links */
+.nav-links li a.active {
+    color: #49f1fd; /* Highlight color for active link */
+    font-weight: bold; /* Optional: bold text */
+    text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.5); /* Optional: subtle shadow for pop-out effect */
+}
+.text-logo span {
+    color: #0FA4AF;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.10% 0.2%;
+    background-color: #1A1A2E;
+    position: fixed; /* Make the navbar fixed */
+    z-index: 1000; /* Ensure it stays above other elements */
+    top: 0; /* Stick to the top of the page */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.322); /* Optional shadow for depth */
+    width: 100%;
+    font-weight: bold;
+}
+.text-logo {
+    font-size: 1.8rem;
+    color: white;
+    font-weight: bold;
+    /* text-align: center; */
+    /* margin-right: 10px; */  
+}
+.logo-image {
+    width: 10rem;
+    height: auto;
+    /* padding-top: 10px; */
+    padding-bottom: 0%;
+}
+.uk{
+    width: 4rem;
+    height: 4rem ;
+    /* padding-top: 10px; */
+    padding-bottom: 0%;
+}
+.partner{
+    width: 10rem;
+    height: 4rem ;
+    /* padding-top: 10px; */
+    padding: 3%;
+}
+.partner-circle{
+    width: 6rem;
+    height: 5rem ;
+    padding: 3%;
+}
+
+
+
+
+
+
+/* Navbar General Styles */
+/* General Styles */
+.topnav {
+    overflow: hidden;
+    background-color:  #1A1A2E;
+    position: sticky; /* Makes the navbar sticky */
+    top: 0; /* Sticks to the top of the page */
+    z-index: 1000; /* Ensures it stays above other elements */
+    display: flex;
+    align-items: center;
+    padding: 0 1%;
+    justify-content: space-between;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Logo and Text Logo */
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo-image {
+    height: 5%;
+    margin-right: 2%;
+}
+
+.text-logo {
+    color: #f2f2f2;
+    font-size: 1.6REM;
+    font-weight: bold;
+}
+
+/* Links */
+.topnav a {
+    float: right;
+    display: block;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 1% ;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+.topnav a:hover {
+    background-color: inherit; /* Background remains unchanged */
+    color: #0FA4AF; /* Text turns blue */
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+    border-radius: 5px;
+}
+
+.topnav a.active {
+    background-color: #0FA4AF;
+    color: white;
+    border-radius: 10px;
+}
+
+/* Hamburger Icon */
+.topnav .icon {
+    display: none;
+    cursor: pointer;
+}
+
+
+
+
+
+
+/* Main Heading */
+
+.hero {
+    text-align: center;
+    /* padding-top: 20px; */
+    background-color: #1A1A2E;
+    /* padding-bottom:100px; */
+    padding: 0% 5% 10% 5%  ;
+}
+.conference {
+    font-size: 2rem;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    margin-top: 0;
+    color: white;
+    text-align: center;
+}
+.title {
+    font-size: 4rem;
+    /* font-weight: bold; */
+    margin-bottom: 30px;
+    line-height: 1.2;
+    background: linear-gradient(45deg, #2edfeb, #13ebfa);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+.details {
+    font-size: 1.3rem;
+    letter-spacing: 2px;
+    margin-top: 1%;
+    color:white;
+    font-weight: bold;
+    text-align: center;
+    padding-bottom: 1%;
+}
+.org {
+    font-size: 1.3rem;
+    letter-spacing: 2px;
+    margin-top: 20px;
+    color:white;
+    /* font-weight: bold; */
+    text-align: center;
+    font-weight: lighter;
+}
+.class  {
+    color: white;
+    text-align: center;
+}
+
+
+
+
+/* Register Now Button */
+.register-btn{
+    display: inline-block;
+    background-color:#0FA4AF ;
+    color: white;
+    padding: 1% 1% ;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    margin-top: 20px;
+    transition: background-color 0.3s ease ,transform 0.3s ease;
+    border: solid #0FA4AF 1px ;
+
+}
+.register-btn:hover{
+    background-color: #1A1A2E;
+    transform: scale(1.05);
+    color: white;
+}
+.partner-p {
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+    color:rgb(255, 255, 255);
+    /* font-weight: bold; */
+    text-align: center;
+    font-weight:bold;
+    margin-top: 4%;
+    padding-top: 3%;
+    padding-bottom: 2%;
+}
+
+
+
+/* About CHRIST  */
+#about-christ a {
+    color: #007bff;
+    text-decoration: none;
+}
+#about-christ a:hover {
+    text-decoration: underline;
+}
+
+
+
+
+
+/* Keynote Speakers Section */
+.keynote-speakers-section {
+    text-align: center;
+    padding: 5% 0;
+    background-color: #1A1A2E;
+    color: #ffffff;
+    
+}
+.keynote-heading {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: white;
+    text-decoration: none;
+    border-bottom: none;
+}
+.speakers-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5%;
+    justify-items: center;
+    padding-left: 6%;
+    padding-right: 6%;
+}
+.speaker-card {
+    display: flex;
+    align-items: center;
+    /* background-color: white; */
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 75%;
+    max-width: 500px;
+    color: black;
+}
+.speaker-photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-right: 5%;
+}
+.speaker-info {
+    text-align: left;
+}
+.speaker-name {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #0FA4AF; /* Accent color */
+    margin: 0;
+}
+.speaker-position {
+    font-size: 1.1rem;
+    color: #ececec;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+.speaker-company {
+    font-size: 1.1rem;
+    color: #ffffff;
+    margin: 5px 0;
+}
+.linkedin-icon {
+    color: #0077B5; /* LinkedIn blue */
+    font-size: 1.5rem;
+    margin-top: 10px;
+    display: inline-block;
+    transition: color 0.3s;
+}
+.linkedin-icon:hover {
+    color: #005582; /* Darker shade on hover */
+}
+.info-icon {
+    color: white;
+}
+.info-icon:hover{
+    color: #0077B5;
+}
+
+
+
+
+/* Committee */
+.committee-name {
+    font-weight: bold;
+    color: #333; /* Customize as needed */
+    font-size: 1.1em; /* Customize as needed */
+}
+.committee-section a {
+    color: #0FA4AF;
+    text-decoration: none;
+}
+
+.committee-section a:hover {
+    color: #024950;
+    text-decoration: underline;
+}
+.committee-section h3 {
+    font-size: 1.5rem;
+    color: #0FA4AF;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+}
+.committee-section{
+    padding-bottom: 50px;
+}
+
+
+
+
+
+/* Registration Fee */
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 4%;
+    margin-bottom: 20px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    overflow: hidden; /* Ensures rounded corners are applied to all sides */
+}
+table th, table td {
+    padding: 2%;
+    text-align: left;
+    border: 1px solid white;
+    font-weight: bold;
+}
+table th {
+    background-color: var(--primary-color);
+    color: white;
+    font-weight: bold;
+
+}
+table td {
+    background-color:#ebfdff ;
+    color: black;
+    border-bottom: 1px solid #e0e0e0; /* Adjust row borders */
+}
+td a {
+    word-break: break-word; /* Break the email if necessary */
+    word-wrap: break-word; /* Ensure wrapping within the container */
+    white-space: normal; /* Allow wrapping on small screens */
+}
+
+
+
+
+
+/* important dates  */
+.timeline {
+    position: relative;
+    padding-left: 40px;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 58px;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background-color: #0FA4AF;
+}
+
+.timeline-item {
+    display: flex;
+    align-items: flex-start; 
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.timeline-circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #0FA4AF;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    position: relative;
+    z-index: 1;
+    margin-right: 20px;
+}
+
+.timeline-content {
+    margin-left: 15px;
+}
+
+.timeline-content h3 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+    font-weight: bold;
+}
+
+.timeline-content p {
+    margin: 5px 0;
+    color: #333232;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.timeline-duration {
+    display: inline-block;
+    padding: 4px 10px;
+    border: 1px solid #0FA4AF;
+    border-radius: 15px;
+    color: #0FA4AF;
+    font-size: 1.2rem;
+    margin-top: 2%;
+}
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 58px;
+    top: 0;
+    width: 4px;
+    background-color: #0FA4AF;
+    height: calc(100% - 40px); /* Adjusts to stop at the last circle */
+}
+
+
+
+
+
+
+
+/* Contact Section */
+#contact {
+    padding: 40px;
+    background-color: #1A1A2E ;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+#contact p {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: var(--text-color);
+}
+
+#contact i {
+    color: var(--primary-color);
+    margin-right: 10px;
+    font-size: 1.2rem;
+}
+
+#contact a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+#contact a:hover {
+    color: var(--secondary-color);
+}
+
+
+/* Contact Section Styles */
+#contact-section {
+    padding: 40px;
+    background-color: #1A1A2E;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    margin-bottom: 40px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.contact-info a:hover{
+    color: white;
+
+}
+
+.contact-info, .address-info, .map-container {
+    flex: 1; /* Each section will take up equal space */
+    padding: 20px;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.1); /* Adjust the opacity for desired transparency */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Optional shadow to enhance floating effect */
+    color: white; /* Ensures text is visible on a dark background */
+    
+}
+
+.contact-info p , .address-info p{
+    text-align: center;
+}
+
+.contact-info h2, .address-info h2, .map-container h2 {
+    font-size: 1.5rem;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.contact-info p, .address-info p, .map-container p{
+    color: white;
+}
+
+
+/* Map-specific styles */
+.map-container iframe {
+    width: 100%;
+    height: 250px;
+    border-radius: 5px;
+    border: none;
+}
+.contact-social-media {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+.contact-social-media a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+.contact-social-media a i {
+    margin: 0;
+    padding: 0;
+}
+.contact-social-media a:hover {
+    transform: scale(1.2);
+    color: var(--accent-color);
+}
+
+/* Social Media Icon Circle Style */
+.icon-circle {
+    color: white;
+    font-size: 1rem;
+    width: 35px;
+    height: 35px;
+    border: 2px solid rgba(255, 255, 255, 0.5); /* Circular border */
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 5px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+.icon-circle:hover {
+    transform: scale(1.1); /* Slight zoom on hover */
+    border-color: #0FA4AF; /* Change border color on hover */
+    color: #0FA4AF; /* Change icon color on hover */
+}
+
+
+
+
+
+/* Footer */
+footer {
+    background-color: rgba(255, 255, 255, 0.1);  /* Solid background color */
+    color: white; /* Text color */
+    font-size: 1.1rem; /* Font size */
+    padding: 10px 0; /* Padding for spacing */
+    text-align: center; /* Center text */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Shadow for depth */
+    display: flex; /* Flexbox for layout */
+    flex-direction: column; /* Stack items vertically */
+    justify-content: center; /* Center content vertically */
+    align-items: center; /* Center items horizontally */
+    margin: 0; /* Remove default margin */
+    width: 100%; /* Full width */
+    height: 60px; /* Fixed height */
+}
+
+footer .copyright {
+    margin: 0; /* No margin */
+}
+
+footer .developer-credit {
+    margin-top: 1%; /* Space between the copyright and developer credit */
+    color: rgb(177, 177, 177);
+}
+
+
+
+
+
+
+@media (max-width: 1024px) {
+    footer .developer-credit .copyright {
+        font-size: 1.4rem;
+    }
+    
+    .news-scroll{
+        font-size: 1.2rem;
+    }
+    .topnav a {
+        display: none; /* Hide links for smaller screens */
+        text-align: left;
+    }
+
+    .topnav a.icon {
+        display: block; /* Show the hamburger menu */
+    }
+
+    .topnav.responsive {
+        /* display: block; Stack the links vertically */
+        display: flex;
+        flex-direction: column; /* Stack links vertically */
+        align-items: flex-start; /* Align links to the left */
+        background-color: #1A1A2E; /* Optional: Add background color */
+        padding: 10px; /* Add spacing for links */
+    }
+
+    .topnav.responsive a {
+        display: block; /* Show links stacked vertically */
+        width: 100%; /* Make links take full width */
+        text-align: left; /* Align text to the left */
+        padding: 10px 20px; /* Add padding to links */
+        color: white; /* Text color */
+        text-decoration: none; /* Remove underline */
+        margin: 0;
+       
+    }
+    .topnav.responsive a {
+        display: block; /* Show links stacked vertically when menu is open */
+    }
+
+    .logo-container {
+        /* justify-content: space-between; Align logo and hamburger icon */
+        width: 100%;
+    }
+    .icon {
+        display: block; /* Display hamburger icon on smaller screens */
+        cursor: pointer;
+        font-size: 24px;
+        color: white;
+    }
+}
+
+/* imp dates */
+@media (max-width: 500px) {
+    body{
+        font-family: 'Poppins';
+    }
+    .timeline {
+        padding-left: 5%; /* Adjust padding for smaller screens */
+    }
+    
+
+    .timeline::before {
+        left: 30px; /* Position the vertical line closer */
+    }
+
+    .timeline-item {
+        flex-direction: column; /* Stack elements vertically */
+        align-items:flex-start; /* Align items to the left */
+    }
+
+    .timeline-circle {
+        margin-right: 0; /* Remove right margin */
+        margin-bottom: 10px; /* Add spacing between the circle and content */
+    }
+
+    .timeline-content {
+        margin-left: 0; /* Remove left margin */
+        text-align: left; /* Ensure left alignment for text */
+    }
+
+    .timeline-duration {
+        font-size: 1rem; /* Slightly smaller font size */
+        padding: 4px 8px; /* Adjust padding for smaller buttons */
+    }
+    .timeline-content h3 {
+        margin-left: 30PX;
+        font-size: 1rem;
+        font-weight: bold;
+        color: #333;
+    }
+
+    .timeline-content p {
+        margin-left: 30PX;
+        color: #333232;
+        font-size: 14px;
+    }
+}
+
+@media (min-width: 500px) and (max-width: 1024px){
+    .timeline {
+        padding-left: 5%; /* Adjust padding for smaller screens */
+    }
+    
+
+    .timeline::before {
+        left: 40px; /* Position the vertical line closer */
+    }
+
+    .timeline-item {
+        flex-direction: column; /* Stack elements vertically */
+        align-items:flex-start; /* Align items to the left */
+    }
+
+    .timeline-circle {
+        margin-right: 0; /* Remove right margin */
+        margin-bottom: 10px; /* Add spacing between the circle and content */
+    }
+
+    .timeline-content {
+        margin-left: 0; /* Remove left margin */
+        text-align: left; /* Ensure left alignment for text */
+    }
+
+    .timeline-duration {
+        font-size: 1rem; /* Slightly smaller font size */
+        padding: 4px 8px; /* Adjust padding for smaller buttons */
+    }
+    .timeline-content h3 {
+        margin-left: 30PX;
+        font-size: 1rem;
+        font-weight: bold;
+        color: #333;
+    }
+
+    .timeline-content p {
+        margin-left: 30PX;
+        color: #333232;
+        font-size: 14px;
+    }
+}
+
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+    body{
+        font-family: 'Poppins';
+    }
+    section{
+        padding: 5% 10% 5% 10%;
+        border-radius: 10px;
+    }
+    
+
+    .hero {
+        padding-top: 5%;
+
+    }
+
+    .conference {
+        font-size: 1.5rem;
+    }
+
+    .title {
+        font-size: 2.5rem;
+    }
+    .register-btn{
+        padding: 2% 2%;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    p, ul, li {
+        font-size: 1rem;
+    }
+
+
+
+    /* keynote speaker */
+    .speakers-grid {
+        grid-template-columns: 1fr; /* Single column layout */
+        gap: 20px; /* Maintain spacing between cards */
+    }
+
+    .speaker-card {
+        flex-direction: column; /* Stack the image and text vertically */
+        align-items: center; /* Center align content */
+        text-align: center; /* Center text for better mobile presentation */
+    }
+
+    .speaker-photo {
+        margin: 0 0 5% 0; /* Adjust margin for vertical layout */
+    }
+
+    .speaker-info {
+        text-align: center; /* Center-align the text for better readability */
+    }
+    .speaker-position{
+        text-align: center;
+    }
+    .speaker-company{
+        text-align: center;
+    }
+
+    /* reg fee */
+    #registration .container {
+        padding: 0 10px; /* Add some padding for small screens */
+    }
+
+    
+    
+
+    footer {
+        font-size: 0.9rem;
+    }
+    .contact-container {
+        flex-direction: column;
+    }
+}
+
+
+/* Call for papers */
+.submit-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px; 
+    font-size: 1.2rem;
+    color: #ffffff;
+    background-color: #0FA4AF;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+   
+}
+.submitbtn{
+    text-align: center;
+}
+
+.submit-button:hover {
+    background-color: #0d8993;
+    color: white;
+}
+.isbn p{
+    text-align: center;
+    font-weight: bold;
+    font-size: 1rem ;
+}
+
+
+
