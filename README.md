@@ -52,12 +52,6 @@ The conference brings together researchers, academicians, and industry experts i
 
 ---
 
-## 📸 Screenshots
-
-*(Add screenshots here if available)*
-
----
-
 ## 🙌 Acknowledgement
 
 Special thanks to **Dr. Rajesh Ramachandran** for the opportunity and guidance throughout the project.
